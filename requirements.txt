@@ -1,0 +1,8 @@
+# Requerimientos detectados desde 01_data_ingestion_pipeline(5).ipynb
+# pip install -r requirements.txt
+soccerdata
+pandas
+requests
+lxml
+beautifulsoup4
+statsbombpy
